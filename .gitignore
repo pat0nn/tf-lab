@@ -1,10 +1,9 @@
 # =========================
 # Terraform local artifacts
 # =========================
-.terraform                 # plugin cache & provider code
 *.tfstate                   # state file (nhạy cảm)
-*.tfstate.*                 # state backups
-.terraform.tfstate.lock.info
+
+
 crash.log
 crash.*.log
 *.plan                      # output từ `terraform plan -out=...`
@@ -16,8 +15,8 @@ crash.*.log
 # =========================
 # Terraform variables/secrets
 # =========================
-terraform.tfvars
-*.tfvars
+# terraform.tfvars
+# *.tfvars
 *.tfvars.json
 *.auto.tfvars
 *.auto.tfvars.json
@@ -64,3 +63,8 @@ Thumbs.db
 *.swp
 *~
 ./.terraform
+.terraform/modules/modules.json
+.terraform
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
